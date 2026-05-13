@@ -1,0 +1,28 @@
+<svg width="720" height="520" viewBox="0 0 720 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Identity verification lens</title>
+  <desc id="desc">A stylized face scan with verification lines and signal nodes.</desc>
+  <rect width="720" height="520" rx="8" fill="#F3F7F5"/>
+  <path d="M96 86H248" stroke="#006D77" stroke-width="8" stroke-linecap="round"/>
+  <path d="M96 122H198" stroke="#83C5BE" stroke-width="8" stroke-linecap="round"/>
+  <path d="M472 398H624" stroke="#006D77" stroke-width="8" stroke-linecap="round"/>
+  <path d="M522 434H624" stroke="#E96F5D" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="360" cy="260" r="154" fill="white" stroke="#DCE4DF" stroke-width="4"/>
+  <path d="M278 277C290 330 322 360 361 360C400 360 431 330 443 277" stroke="#172026" stroke-width="10" stroke-linecap="round"/>
+  <path d="M280 235C298 218 318 218 337 235" stroke="#172026" stroke-width="10" stroke-linecap="round"/>
+  <path d="M383 235C402 218 422 218 440 235" stroke="#172026" stroke-width="10" stroke-linecap="round"/>
+  <path d="M360 244V291" stroke="#172026" stroke-width="10" stroke-linecap="round"/>
+  <path d="M312 164C332 150 382 136 422 166" stroke="#006D77" stroke-width="10" stroke-linecap="round"/>
+  <rect x="215" y="116" width="290" height="290" rx="8" stroke="#3B6EA8" stroke-width="4" stroke-dasharray="18 14"/>
+  <path d="M184 164H250" stroke="#E96F5D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M470 164H536" stroke="#E96F5D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M184 356H250" stroke="#F1B84B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M470 356H536" stroke="#F1B84B" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="184" cy="164" r="13" fill="#E96F5D"/>
+  <circle cx="536" cy="164" r="13" fill="#E96F5D"/>
+  <circle cx="184" cy="356" r="13" fill="#F1B84B"/>
+  <circle cx="536" cy="356" r="13" fill="#F1B84B"/>
+  <path d="M160 260H246" stroke="#83C5BE" stroke-width="6" stroke-linecap="round"/>
+  <path d="M474 260H560" stroke="#83C5BE" stroke-width="6" stroke-linecap="round"/>
+  <path d="M360 74V128" stroke="#006D77" stroke-width="6" stroke-linecap="round"/>
+  <path d="M360 392V446" stroke="#006D77" stroke-width="6" stroke-linecap="round"/>
+</svg>

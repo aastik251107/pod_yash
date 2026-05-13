@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrueTrace | AI Identity Verification & Deepfake Detection</title>
+    <meta name="description" content="TrueTrace is a premium forensic tool for detecting deepfakes and verifying digital identity. Protect yourself from AI-generated misinformation.">
+    <link rel="stylesheet" href="styles.css?v=design-v3" />
+  </head>
+  <body>
+    <section class="loading-screen" id="loadingScreen" aria-live="polite">
+      <div class="loader-card">
+        <span class="loader-mark">TT</span>
+        <div class="loader-line"></div>
+        <h1>TrueTrace</h1>
+        <p>Initializing Neural Core...</p>
+      </div>
+    </section>
+
+    <section class="login-screen" id="loginScreen" hidden>
+      <div class="login-copy">
+        <span class="eyebrow">Digital Integrity</span>
+        <h1>Verify the Unverifiable.</h1>
+        <p class="lead">
+          Deepfake reports involve sensitive data. We require a secure session 
+          to ensure accountability and data privacy during the forensic analysis.
+        </p>
+        <div class="login-proof-grid">
+          <article>
+            <strong>01</strong>
+            <h3>Private Sandbox</h3>
+            <p>Isolated environment for secure media processing.</p>
+          </article>
+          <article>
+            <strong>02</strong>
+            <h3>Human-in-the-Loop</h3>
+            <p>Guided analysis for nuanced verification.</p>
+          </article>
+          <article>
+            <strong>03</strong>
+            <h3>Immutable Logs</h3>
+            <p>Traceable reporting for legal and platform review.</p>
+          </article>
+        </div>
+      </div>
+
+      <form class="login-panel" id="loginForm">
+        <h2>Access Portal</h2>
+        <label for="emailInput">
+          <span>Official Email</span>
+          <input id="emailInput" type="email" placeholder="name@agency.com" required />
+        </label>
+        <label for="passwordInput">
+          <span>Security Token</span>
+          <input id="passwordInput" type="password" placeholder="••••••••" required minlength="4" />
+        </label>
+        <button class="primary-action" type="submit">Authenticate Session</button>
+        <p class="login-hint">Demo: Use any credentials (min. 4 chars).</p>
+      </form>
+    </section>
+
+    <div class="app-shell" id="appShell" hidden>
+      <header class="topbar">
+        <a class="brand" href="#app" aria-label="TrueTrace Home">
+          <span class="brand-mark">TT</span>
+          <span>TrueTrace</span>
+        </a>
+        <nav aria-label="Primary Navigation">
+          <a href="#app" title="Analyze media for AI artifacts">Forensic Lab</a>
+          <a href="#trust" title="Understand the deepfake crisis">The Crisis</a>
+          <a href="#signals" title="Learn about neural detection">Neural Signals</a>
+        </nav>
+        <div style="display: flex; gap: 1rem; align-items: center;">
+          <div class="status-pill">System: Nominal</div>
+          <button class="icon-button" id="helpButton" title="Help & Documentation">?</button>
+          <button class="secondary-action" id="logoutButton" style="min-height: 36px; font-size: 0.8rem; padding: 0 12px;">Logout</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="workspace" id="app">
+          <div class="intro-panel">
+            <span class="eyebrow">Neural Forensic Lab</span>
+            <h1>Trust, but verify with AI.</h1>
+            <p class="lead">
+              When fakes can mimic reality perfectly, security becomes a personal challenge. 
+              TrueTrace provides the forensic tools to see beyond the pixels.
+            </p>
+            <div class="human-note">
+              <strong>The Identity Paradox:</strong>
+              If an AI can look and sound like anyone, proving your own identity 
+              becomes the ultimate security hurdle.
+            </div>
+            <div class="priority-strip">
+              <article>
+                <span>Step 1</span>
+                <strong>Ingest</strong>
+              </article>
+              <article>
+                <span>Step 2</span>
+                <strong>Deconstruct</strong>
+              </article>
+              <article>
+                <span>Step 3</span>
+                <strong>Validate</strong>
+              </article>
+            </div>
+
+            <div class="quotes-ticker">
+              <span class="eyebrow">Awareness Cues</span>
+              <div class="quote-content">
+                <p id="quoteText">"In the age of synthetic media, seeing is no longer believing. Verification is the new default."</p>
+                <cite id="quoteCite">— Neural Ethics Board</cite>
+              </div>
+            </div>
+          </div>
+
+          <section class="detector-shell" aria-label="AI Media Analyzer">
+            <div class="detector-header">
+              <div>
+                <span class="eyebrow">Media Analysis Engine</span>
+                <h2>Upload Evidence</h2>
+              </div>
+              <span class="status-pill" id="scanStatus">Ready for Input</span>
+            </div>
+
+            <div class="scanner-layout">
+              <label class="dropzone" id="dropzone" for="fileInput">
+                <input id="fileInput" type="file" accept="image/*,video/*,audio/*" />
+                <div id="mediaPreview" class="media-preview" aria-live="polite"></div>
+                <div class="scanning-line"></div>
+                <div class="upload-icon">+</div>
+                <span class="drop-title">Drop Forensic Data</span>
+                <span class="drop-help">Supports High-Res Images, Video, and Spatial Audio.</span>
+              </label>
+
+
+              <aside class="result-panel">
+                <div class="score-ring" id="scoreRing" style="--score: 0">
+                  <span id="scoreValue">--</span>
+                  <small>Risk Factor</small>
+                </div>
+                <h3 id="resultTitle">No Analysis Performed</h3>
+                <p id="resultCopy">Initialize the AI check to generate a risk profile based on neural artifacts.</p>
+                <div style="display: flex; flex-direction: column; gap: 0.75rem; width: 100%;">
+                  <button class="primary-action" id="scanButton" type="button" disabled>Run Neural Scan</button>
+                  <button class="primary-action report-action" id="reportButton" type="button" hidden>Report to Government</button>
+                  <button class="secondary-action" id="resetButton" type="button" style="width: 100%;" hidden>Reset Analysis</button>
+                </div>
+                <p class="report-note" id="reportNote" hidden>Evidence prepared for official submission.</p>
+              </aside>
+            </div>
+
+            <section class="analytics-panel" aria-label="Detection Analytics">
+              <span class="eyebrow">Detection Metrics</span>
+              <h2 id="analyticsTitle">Scan Queue Empty</h2>
+              <div class="analytics-grid" id="analyticsGrid">
+                <!-- Metrics injected here -->
+              </div>
+            </section>
+
+            <section class="history-panel" id="historyPanel" hidden>
+              <span class="eyebrow">Recent History</span>
+              <div class="history-list" id="historyList">
+                <!-- Recent scans injected here -->
+              </div>
+            </section>
+          </section>
+        </section>
+
+        <section class="trust-band" id="trust">
+          <div class="section-copy">
+            <span class="eyebrow">The Trust Crisis</span>
+            <h2>Identity is under attack.</h2>
+            <p>
+              This is more than a cyber threat; it's a fundamental breakdown of social trust. 
+              When hearing and seeing are no longer believing, we need a new layer of proof.
+            </p>
+          </div>
+          <div class="impact-grid">
+            <article>
+              <span>01</span>
+              <h3>Neural Impersonation</h3>
+              <p>AI can now mimic bio-signatures, making social engineering effortless.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Systemic Erosion</h3>
+              <p>Financial and legal systems rely on human certainty that no longer exists.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>The Verification Gap</h3>
+              <p>The speed of synthesis outpaces the speed of human skepticism.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="signals" id="signals">
+          <div class="section-copy" style="text-align: center; margin-bottom: 4rem;">
+            <span class="eyebrow">Neural Artifacts</span>
+            <h2>How we detect the synthesis</h2>
+          </div>
+          <div class="signal-list">
+            <article>
+              <div class="signal-dot">1</div>
+              <h3>Chroma-Shift Analysis</h3>
+              <p>Detecting subtle lighting inconsistencies in AI-generated facial textures.</p>
+            </article>
+            <article>
+              <div class="signal-dot">2</div>
+              <h3>Temporal Phasing</h3>
+              <p>Identifying micro-stutters and frame-rate artifacts in synthetic video.</p>
+            </article>
+            <article>
+              <div class="signal-dot">3</div>
+              <h3>Sonic Anomalies</h3>
+              <p>Analyzing the frequency spectrum for synthetic vocal resonance signatures.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>&copy; 2026 TrueTrace Systems. Forensic prototype for research and development.</p>
+      </footer>
+    </div>
+
+    <dialog class="report-dialog" id="reportDialog">
+      <form method="dialog" id="reportForm">
+        <span class="eyebrow">Official Forensic Report</span>
+        <h2>Submit AI Incident</h2>
+        <p id="reportSummary" style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 2rem; line-height: 1.5;"></p>
+        
+        <div class="report-grid">
+          <label class="report-field">
+            <span>Reporting Agency</span>
+            <select id="agencySelect" required>
+              <option value="cyber-cell">Cyber Crime Cell</option>
+              <option value="digital-safety">Digital Safety Authority</option>
+              <option value="neural-ethics">Neural Ethics Board</option>
+            </select>
+          </label>
+
+          <label class="report-field">
+            <span>Incident Category</span>
+            <select id="categorySelect" required>
+              <option value="misinfo">Election Misinformation</option>
+              <option value="identity">Identity Fraud</option>
+              <option value="harassment">Synthetic Harassment</option>
+              <option value="commercial">Commercial Forgery</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="report-field" for="reportDescription">
+          <span>Forensic Observations</span>
+          <textarea id="reportDescription" rows="3" placeholder="Describe the neural artifacts or context..."></textarea>
+        </label>
+
+        <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+          <button class="primary-action" id="confirmReportButton" type="button" style="background: var(--danger);">Authorize Submission</button>
+          <button class="secondary-action" id="cancelReportButton" type="button" style="flex: 1;">Cancel</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="script.js?v=design-v3"></script>
+  </body>
+</html>
